@@ -1,6 +1,6 @@
-# 自然小探險隊 — 素材集中索引（2026-11-23）
+# 自然小探險隊 — 素材集中索引（2026-11-30）
 
-最新狀態：彩虹、密度、蝴蝶、日食、月食、冰水杯與影子篇均已正式發布驗收；冰水杯為2026-11-16原週次補發，影子篇於2026-11-23 09:10台灣時間驗收。浮沉篇維持2026-11-30原週次；下表保留原附件定位，實際GitHub路徑及hash見文末。
+最新狀態：彩虹、密度、蝴蝶、日食、月食、冰水杯、影子與浮沉篇均已正式發布驗收；浮沉篇已於2026-11-30 09:07台灣時間通過正式部署驗收。紙橋篇維持2026-12-07，砂糖與玩具車篇仍缺正式圖檔、正文範本及核准；下表保留原附件定位，實際GitHub路徑及hash見文末。
 
 用途：ChatGPT 與 Codex 協作時先看本表，再核對官網及素材實體。**找到 ChatGPT 檔案庫附件，不等於圖片已上傳 GitHub，也不等於官網已發布。**
 
@@ -75,13 +75,13 @@
 - 已從Library分享ID `libfile_8632a681465c819186da1885ad146f38` 實際下載34,863,002 bytes的單數字頁碼ZIP。原ZIP與16張裁切稿保留本機，SHA256已核對未改動。初稿頁碼重疊及低解析問題已記錄在PR #45。
 - 使用者本次明確授權「必要時重新生成」。逐頁參照原作重製繁中及日文各8頁，保留角色、故事、對白及實驗結果；人工逐頁對照，日文第2頁一度多加的結果列已移除。此版是AI重製閱讀版，不是原生高解析原稿，也不宣稱從低解析圖無損恢復細節。
 - AI原生輸出尺寸與統一1440×2560輸出、各頁hash、原包hash及檢查範圍見 `float-sink-preparation-20261105.json`。重製合集：`assets/images/science-approved/float-sink.png`；逐頁PNG／無損WebP：`assets/images/panels/float-sink/zh-TW-page-01`～`08`及`ja-JP-page-01`～`08`（各有.png、.webp）；兩份8頁PDF：`assets/downloads/science/float-or-sink-zh-TW-regenerated.pdf` 與 `float-or-sink-ja-JP-regenerated.pdf`。
-- 範本：`_operations/science-pages/float-or-sink.html`；manifest ID `float-sink`，未建立公開文章，未加入科學目錄。頁碼各自1～8、語言跳轉、每頁可展開原文與親子實驗補充已備妥。
+- 範本：`_operations/science-pages/float-or-sink.html`；manifest ID `float-sink`；已發布並正式驗證：https://shezi.org.tw/science/float-or-sink/；PR #73。頁碼各自1～8、語言跳轉、每頁可展開原文與親子實驗補充均可用。
 - 本機16張PNG與WebP像素一致；兩份PDF共16頁已重新渲染檢視；獨立預覽320／390／768／1440寬度無橫向溢出。未到期閘門與到期準備、重跑測試通過。正式資產須合併部署後另行驗證，不以本機檢查冒充已發布。
 
 
 ### 浮沉篇正式素材驗收
 
-2026-11-05T16:53:20.385202+08:00 已完成正式素材驗證：16頁PNG／無損WebP、刊頭PNG／WebP、重製合集與兩份8頁PDF共37項網址HTTP成功，hash一致，PNG／WebP尺寸及像素一致。素材PR #46已通過Verify Jekyll articles並合併，Pages部署commit `afaa0360409f049002fd56023f01117da1e81fd3` 成功；驗收證據：`float-sink-assets-verified-20261105.json`。正式文章仍HTTP404，科學目錄尚無本集連結，維持2026-11-30 09:00原週次。這是素材同步及準備完成，不是文章已發布。
+2026-11-05T16:53:20.385202+08:00 已完成正式素材驗證：16頁PNG／無損WebP、刊頭PNG／WebP、重製合集與兩份8頁PDF共37項網址HTTP成功，hash一致，PNG／WebP尺寸及像素一致。素材PR #46已通過Verify Jekyll articles並合併，Pages部署commit `afaa0360409f049002fd56023f01117da1e81fd3` 成功；驗收證據：`float-sink-assets-verified-20261105.json`。該段為2026-11-05素材準備驗收紀錄；正式文章已於2026-11-30依原週次發布，最新發布結果見下方正式驗收。
 
 
 ## 2026-11-09 月食篇正式驗收
@@ -112,3 +112,8 @@
 ## 2026-11-26 繁中重製預覽交接（未完成發布準備）
 
 砂糖篇與玩具車篇各有8頁繁中AI重製預覽保存在基金會工作區 `Shezi_Comic_Character_Edit/regenerated/`；砂糖第1頁獲使用者定案，其餘頁面已生成，未記為逐頁驗收通過。使用者要求依既有週次安排發布。這些圖檔尚未同步GitHub；日文圖片、發布範本、manifest及正式素材驗收仍待補。不得將預覽稿或本紀錄視為部署完成。玩具車篇第5、6頁毛巾覆蓋斜坡的原稿實驗控制條件須查核。主表週次不變，仍由既有ChatGPT主排程處理；到期缺件則停止並通知。
+
+
+## 2026-11-30 浮沉篇正式驗收
+
+浮沉篇依2026-11-30原週次發布，發布PR #73及Pages部署均成功。2026-11-30 09:07台灣時間已驗證正式文章、科學目錄、完整重製合集、繁中8頁與日文8頁閱讀圖、目錄刊頭及兩份8頁PDF。全部網址HTTP 200且可解碼，尺寸與SHA256符合資料檔，PNG／WebP像素一致，PDF頁數及文章下載連結正確。部署commit：`4e2f4d4646c9910462045112ad4c3e4c13603eec`；證據：`science-verification-20261130.json`。
