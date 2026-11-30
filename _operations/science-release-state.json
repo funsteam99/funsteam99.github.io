@@ -61,5 +61,11 @@
     "verified_at": "2026-11-23T09:10:26+08:00",
     "deployment_commit": "cbf3e4cfa4de7188d7a67d25491b73188a93ddf2",
     "pr": 66
+  },
+  "float-sink": {
+    "scheduled_at": "2026-11-30T09:00:00+08:00",
+    "status": "prepared",
+    "url": "https://shezi.org.tw/science/float-or-sink/",
+    "source_sha256": "05c663bc156a673328c07e4f8d931b6e1fb65829fc893a79422c904d4803f9df"
   }
 }
