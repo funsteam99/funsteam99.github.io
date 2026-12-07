@@ -16,7 +16,7 @@ class Reader(HTMLParser):
         attrs = dict(attrs)
         if tag == 'section' and attrs.get('class') == 'panel-reader':
             self.in_reader = True
-        if self.in_reader and tag == 'img' and '/assets/images/panels/' in attrs.get('src', ''):
+        if self.in_reader and tag == 'img':
             self.images.append((attrs['src'], int(attrs['width']), int(attrs['height'])))
             assert attrs.get('alt') and attrs.get('loading') in ('eager','lazy')
         if tag == 'figcaption' and attrs.get('class') == 'panel-reader__number':
