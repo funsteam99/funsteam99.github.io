@@ -73,8 +73,11 @@
   },
   "paper-bridge": {
     "scheduled_at": "2026-12-07T09:00:00+08:00",
-    "status": "prepared",
+    "status": "verified",
     "url": "https://shezi.org.tw/science/paper-bridge/",
-    "source_sha256": "b6a729b15c4695045584655fd381b559adaa7eb3821ab0d0b43955ae0510120f"
+    "source_sha256": "b6a729b15c4695045584655fd381b559adaa7eb3821ab0d0b43955ae0510120f",
+    "verified_at": "2026-12-07T09:11:14+08:00",
+    "deployment_commit": "4db94b48e3cb1a3cb73a26b9c6e698469df420d3",
+    "pr": 79
   }
 }
