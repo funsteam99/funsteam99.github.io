@@ -1,6 +1,6 @@
-# 自然小探險隊 — 素材集中索引（2026-11-30）
+# 自然小探險隊 — 素材集中索引（2026-12-07）
 
-最新狀態：彩虹、密度、蝴蝶、日食、月食、冰水杯、影子與浮沉篇均已正式發布驗收；浮沉篇已於2026-11-30 09:07台灣時間通過正式部署驗收。紙橋篇維持2026-12-07，砂糖與玩具車篇仍缺正式圖檔、正文範本及核准；下表保留原附件定位，實際GitHub路徑及hash見文末。
+最新狀態：彩虹、密度、蝴蝶、日食、月食、冰水杯、影子、浮沉與紙橋篇均已正式發布驗收；紙橋篇已於2026-12-07 09:11台灣時間通過正式部署驗收。砂糖、玩具車與冰塊篇仍依主表缺件狀態處理；下表保留原附件定位，實際GitHub路徑及hash見文末。
 
 用途：ChatGPT 與 Codex 協作時先看本表，再核對官網及素材實體。**找到 ChatGPT 檔案庫附件，不等於圖片已上傳 GitHub，也不等於官網已發布。**
 
@@ -88,10 +88,10 @@
 
 月食篇依原週次新增文章與目錄卡片，發布PR #51及Pages部署均成功；2026-11-09 09:09台灣時間已驗證正式文章、科學目錄、完整原圖、7格閱讀圖及目錄刊頭。PNG／WebP均HTTP 200且可解碼，尺寸與PNG SHA256符合資料檔，WebP與PNG像素一致。部署commit：`f151728b4063a30974704ec9981dc0406b9eb94a`；證據：`science-verification-20261109.json`。
 
-## 紙橋大挑戰待發布素材
+## 紙橋大挑戰素材與發布
 
 - 2026-12-07 09:00 Asia/Taipei；七格繁中已核准，素材位於 `assets/images/science-approved/paper-bridge/panel-01.png` 至 `panel-07.png`。第5、6格為摺紙方向修正版，第5格文字已修正。
-- 待發布範本 `_operations/science-pages/paper-bridge.html`；發布資料見 `_operations/science-release-manifest.json` 的 `paper-bridge`。不得提前發布。
+- 範本 `_operations/science-pages/paper-bridge.html`；發布資料見 `_operations/science-release-manifest.json` 的 `paper-bridge`。已發布並正式驗證：https://shezi.org.tw/science/paper-bridge/；PR #79。
 
 
 ## 2026-11-23 冰水杯篇與影子篇正式驗收
@@ -134,3 +134,8 @@
 ### 使用者定案與科學參考（2026-11-30）
 
 使用者允收941×1672尺寸，並在查閱科學參考後確認修正版定案。TheDadLab 比較包布及未包覆冰塊，約兩小時後觀察到布料保冰效果好：https://www.youtube.com/watch?v=-vw7DIc7-fk 。美國化學學會的活動說明隔熱材料減慢外界熱量傳遞：https://www.acs.org/education/celebrating-chemistry-editions/2021-ccew/insulation-activity.html 。參考條件與本漫畫不完全相同，不代表本套條件已實體預試。發布範本與manifest仍待完成；未完成不得發布。
+
+
+## 2026-12-07 紙橋篇正式驗收
+
+紙橋篇依2026-12-07原週次發布，發布PR #79及Pages部署均成功。2026-12-07 09:11台灣時間已驗證正式文章、科學目錄及七格閱讀圖；PNG／WebP均HTTP 200且可解碼，尺寸與PNG SHA256符合資料檔，WebP與PNG像素一致，閱讀器CSS與第一格原圖入口正常。部署commit：`4db94b48e3cb1a3cb73a26b9c6e698469df420d3`；證據：`science-verification-20261207.json`。
