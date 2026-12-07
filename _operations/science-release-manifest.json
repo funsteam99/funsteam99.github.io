@@ -108,5 +108,65 @@
     "template": "_operations/science-pages/paper-bridge.html",
     "template_sha256": "67908aed05da43fc5bab0a8fd955e92bb19d125478ba7c71970e45bc1f12c3d1",
     "card": "    <article class=\"science-card\" data-science-id=\"paper-bridge\">\n      <a href=\"{{ '/science/paper-bridge/' | relative_url }}\"><img src=\"{{ '/assets/images/science-approved/paper-bridge/panel-01.png' | relative_url }}\" alt=\"紙橋大挑戰\" loading=\"lazy\"></a>\n      <div class=\"science-card__body\"><p>自然小探險隊</p><h2>紙橋大挑戰：怎樣讓紙更堅固？</h2><p>改變紙的形狀，比較紙橋的承重能力。</p><a class=\"science-card__link\" href=\"{{ '/science/paper-bridge/' | relative_url }}\">閱讀分格漫畫 →</a></div>\n    </article>\n"
+  },
+  {
+    "id": "sugar-2026",
+    "title": "砂糖去哪裡了？",
+    "scheduled_date": "2026-12-14",
+    "slug": "where-does-sugar-go",
+    "source": "/assets/images/science-approved/sugar-2026/page-01.png",
+    "source_sha256": "3ff5cb2c1901c69b289b1aa231fefaeb260fd6e9f15acf8eb09da383d01f4e25",
+    "template": "_operations/science-pages/where-does-sugar-go.html",
+    "template_sha256": "a5362c1ae38cdf69cad1fe39155591a2909f3241ff508811ff7a28c2d3b6d878",
+    "card": "    <article class=\"science-card\" data-science-id=\"sugar-2026\">\n      <a href=\"{{ '/science/where-does-sugar-go/' | relative_url }}\"><img src=\"{{ '/assets/images/science-approved/sugar-2026/page-01.png' | relative_url }}\" alt=\"砂糖去哪裡了？\" loading=\"lazy\"></a>\n      <div class=\"science-card__body\"><p>自然小探險隊</p><h2>砂糖去哪裡了？</h2><p>跟著自然小探險隊，觀察砂糖在水中的變化。</p><a class=\"science-card__link\" href=\"{{ '/science/where-does-sugar-go/' | relative_url }}\">閱讀分格漫畫 →</a></div>\n    </article>\n",
+    "validate_panels": true
+  },
+  {
+    "id": "toycar-2026",
+    "title": "玩具車的滑行大挑戰",
+    "scheduled_date": "2026-12-21",
+    "slug": "toy-car-sliding-challenge",
+    "source": "/assets/images/science-approved/toycar-2026/page-01.png",
+    "source_sha256": "3a3fc139c84cedb44ed41237e35c9bb31c4cc28e5ca942ccc115c7d0fe3ed8e0",
+    "template": "_operations/science-pages/toy-car-sliding-challenge.html",
+    "template_sha256": "fb79e42eb5191daf69d4cbd30d2e065079b1e3d9dd48135bd9ba82bd5905a0a2",
+    "card": "    <article class=\"science-card\" data-science-id=\"toycar-2026\">\n      <a href=\"{{ '/science/toy-car-sliding-challenge/' | relative_url }}\"><img src=\"{{ '/assets/images/science-approved/toycar-2026/page-01.png' | relative_url }}\" alt=\"玩具車的滑行大挑戰\" loading=\"lazy\"></a>\n      <div class=\"science-card__body\"><p>自然小探險隊</p><h2>玩具車的滑行大挑戰</h2><p>跟著自然小探險隊，觀察玩具車的滑行。</p><a class=\"science-card__link\" href=\"{{ '/science/toy-car-sliding-challenge/' | relative_url }}\">閱讀分格漫畫 →</a></div>\n    </article>\n",
+    "validate_panels": true
+  },
+  {
+    "id": "ice-insulation",
+    "title": "冰塊的保暖大作戰",
+    "scheduled_date": "2026-12-28",
+    "slug": "ice-insulation",
+    "source": "/assets/images/panels/ice-insulation/zh-TW-page-01.png",
+    "source_sha256": "5f1b9188a4b48b237e69a221aa6f419f353de70c2f69298628b28852e15546ff",
+    "template": "_operations/science-pages/ice-insulation.html",
+    "template_sha256": "135127eb65f4e3a2556abfe3b839cae74d7e7b7d2c9b2bc10e5ad1cd7f91e894",
+    "card": "    <article class=\"science-card\" data-science-id=\"ice-insulation\">\n      <a href=\"{{ '/science/ice-insulation/' | relative_url }}\"><img src=\"{{ '/assets/images/panels/ice-insulation/zh-TW-page-01.png' | relative_url }}\" alt=\"冰塊的保暖大作戰\" loading=\"lazy\"></a>\n      <div class=\"science-card__body\"><p>自然小探險隊</p><h2>冰塊的保暖大作戰</h2><p>跟著自然小探險隊，觀察冰塊與保暖材料。</p><a class=\"science-card__link\" href=\"{{ '/science/ice-insulation/' | relative_url }}\">閱讀分格漫畫 →</a></div>\n    </article>\n",
+    "validate_panels": true
+  },
+  {
+    "id": "sound-vibration",
+    "title": "小鼓上的跳舞紙片",
+    "scheduled_date": "2027-01-04",
+    "slug": "dancing-paper-drum",
+    "source": "/assets/images/science-approved/sound-vibration/page-01.png",
+    "source_sha256": "4f04910d36f5c8a6988b4a3ff7a1417a1c19986280266cca0a625354956d481f",
+    "template": "_operations/science-pages/dancing-paper-drum.html",
+    "template_sha256": "a42b861a37d6c6ce4d6fc7eade5c53714bd1d1471cfa50ae311f2d0365381257",
+    "card": "    <article class=\"science-card\" data-science-id=\"sound-vibration\">\n      <a href=\"{{ '/science/dancing-paper-drum/' | relative_url }}\"><img src=\"{{ '/assets/images/science-approved/sound-vibration/page-01.png' | relative_url }}\" alt=\"小鼓上的跳舞紙片\" loading=\"lazy\"></a>\n      <div class=\"science-card__body\"><p>自然小探險隊</p><h2>小鼓上的跳舞紙片</h2><p>跟著自然小探險隊，觀察鼓面的振動與紙片。</p><a class=\"science-card__link\" href=\"{{ '/science/dancing-paper-drum/' | relative_url }}\">閱讀分格漫畫 →</a></div>\n    </article>\n",
+    "validate_panels": true
+  },
+  {
+    "id": "water-drop-lens",
+    "title": "神奇的水滴放大鏡",
+    "scheduled_date": "2027-01-11",
+    "slug": "water-drop-lens",
+    "source": "/assets/images/science-approved/water-drop-lens/page-01.png",
+    "source_sha256": "aa3386e9a7b78e464f16e47d2343037ebe1165abb5804c7161e6b6e6b6554e1d",
+    "template": "_operations/science-pages/water-drop-lens.html",
+    "template_sha256": "444155c99b022d67a83151ff49b7990efbbc333ecfa8da08763e245495147880",
+    "card": "    <article class=\"science-card\" data-science-id=\"water-drop-lens\">\n      <a href=\"{{ '/science/water-drop-lens/' | relative_url }}\"><img src=\"{{ '/assets/images/science-approved/water-drop-lens/page-01.png' | relative_url }}\" alt=\"神奇的水滴放大鏡\" loading=\"lazy\"></a>\n      <div class=\"science-card__body\"><p>自然小探險隊</p><h2>神奇的水滴放大鏡</h2><p>跟著自然小探險隊，觀察水滴與影像的變化。</p><a class=\"science-card__link\" href=\"{{ '/science/water-drop-lens/' | relative_url }}\">閱讀分格漫畫 →</a></div>\n    </article>\n",
+    "validate_panels": true
   }
 ]

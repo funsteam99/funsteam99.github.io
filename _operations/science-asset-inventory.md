@@ -163,3 +163,8 @@
 - `assets/images/science-approved/water-drop-lens/page-06.png`：`e395e80e14dce7239caba3dc840f33d52869b31efb96e53ae02a2c99af42d65c`
 - `assets/images/science-approved/water-drop-lens/page-07.png`：`f37be7b9d9ed4aef5de97cfcffb4c56d071a54d983fb53e3c3ddd11f33d53bdc`
 - `assets/images/science-approved/water-drop-lens/page-08.png`：`b3a192f49441cd81773550fe799be52eaeff4ae9693bf4f8350780d7f066f641`
+
+
+## 五篇發布資料備妥（2026-12-07）
+
+砂糖、玩具車、冰塊、小鼓及水滴篇各有繁中8頁PNG與無損WebP，逐張解碼像素一致；圖片資訊和SHA-256見 `_data/comic_panels.json`。發布範本和manifest已建立，前文缺件描述為歷史狀態。五篇尚未到期發布，維持原定週次，由既有主排程依流程發布並驗證。

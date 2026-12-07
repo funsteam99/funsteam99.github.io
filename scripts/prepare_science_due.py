@@ -41,6 +41,16 @@ def plan(root, now):
         template=root/work['template']
         if sha(source)!=work['source_sha256'] or sha(template)!=work['template_sha256']:
             raise ValueError('Approved source/template changed: '+work['id'])
+        if work.get('validate_panels'):
+            comics = json.loads((root/'_data/comic_panels.json').read_text('utf-8'))
+            items = comics[work['id']]['items']
+            if len(items) != 8:
+                raise ValueError('Expected eight panels: '+work['id'])
+            for item in items:
+                for field, digest in [('png', 'png_sha256'), ('webp', 'webp_sha256')]:
+                    asset = root/item[field].lstrip('/')
+                    if not asset.is_file() or sha(asset) != item[digest]:
+                        raise ValueError('Missing or changed panel: '+item[field])
         page=root/'science'/f"{work['slug']}.html"
         index=(root/'science/index.html').read_text('utf-8')
         if work['id'] in state:
