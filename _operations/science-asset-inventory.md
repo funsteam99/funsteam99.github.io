@@ -139,3 +139,27 @@
 ## 2026-12-07 紙橋篇正式驗收
 
 紙橋篇依2026-12-07原週次發布，發布PR #79及Pages部署均成功。2026-12-07 09:11台灣時間已驗證正式文章、科學目錄及七格閱讀圖；PNG／WebP均HTTP 200且可解碼，尺寸與PNG SHA256符合資料檔，WebP與PNG像素一致，閱讀器CSS與第一格原圖入口正常。部署commit：`4db94b48e3cb1a3cb73a26b9c6e698469df420d3`；證據：`science-verification-20261207.json`。
+
+
+## 2026-12-07 五篇狀態更新
+
+使用者確認砂糖、玩具車、冰塊、小鼓及水滴篇內容與圖片已驗收；實驗預試不列為發布前置。以下為最新狀態，前文有關驗收或砂糖、玩具車圖片未上傳的記載保留作歷史紀錄，不代表現況。砂糖與玩具車繁中各8頁已由PR #72同步，路徑分別為 `assets/images/science-approved/sugar-2026/page-01.png` 至 `page-08.png`、`assets/images/science-approved/toycar-2026/page-01.png` 至 `page-08.png`。冰塊繁中8頁路徑為 `assets/images/panels/ice-insulation/zh-TW-page-01.png` 至 `zh-TW-page-08.png`。五篇發布範本及 manifest 尚待補齊，到期缺件不得發布，不更動既有週次。
+
+小鼓與水滴篇各8頁繁中 PNG 同步至下列路徑，尺寸皆為 941×1672；下列為檔案 SHA-256。水滴第4頁為手部修正版、第7頁為修正版。這是圖片同步及使用者驗收確認，不代表文章已發布。
+
+- `assets/images/science-approved/sound-vibration/page-01.png`：`4f04910d36f5c8a6988b4a3ff7a1417a1c19986280266cca0a625354956d481f`
+- `assets/images/science-approved/sound-vibration/page-02.png`：`eaf2fdb76655db36c33e468fc0f4e4d6f4f4b45dd32a91d93e073efff77b3dc0`
+- `assets/images/science-approved/sound-vibration/page-03.png`：`14cfdea027764b235ef4f02b56516dfb87235c55fb1475401e7deafcb965dffb`
+- `assets/images/science-approved/sound-vibration/page-04.png`：`961194599e69c9ea6d141bce258a72afe373cbe3dfcf9a79e84ce0f9d85a9fd2`
+- `assets/images/science-approved/sound-vibration/page-05.png`：`4fc5dfb32ec285f00471288330e1f5f18b397d96cd5e6f02bc52621dfb3e49b8`
+- `assets/images/science-approved/sound-vibration/page-06.png`：`3a7ef9e025007def798dc06f587e3e0aba124ad6f4482a12e66cf33701c2957e`
+- `assets/images/science-approved/sound-vibration/page-07.png`：`88c850453f5371aa3a2dc5d720f1fb7ed6facf91fa1901a77bc4ed37fbb4150f`
+- `assets/images/science-approved/sound-vibration/page-08.png`：`d09ab1ed0c5134c345d39c39c11d07de9acd0c93816f998e6a5d52af8d43ca5e`
+- `assets/images/science-approved/water-drop-lens/page-01.png`：`aa3386e9a7b78e464f16e47d2343037ebe1165abb5804c7161e6b6e6b6554e1d`
+- `assets/images/science-approved/water-drop-lens/page-02.png`：`2baf9b70aaddc0b600bd099a4a338e4500193085f0b377136776f632163066ca`
+- `assets/images/science-approved/water-drop-lens/page-03.png`：`52621feae35b370f90c0b512cd6b78097f828232163f64c45ff4bde2b5290fd1`
+- `assets/images/science-approved/water-drop-lens/page-04.png`：`e656bb007849efee91492bf3674b0f19ef6a585db31a825d0d0191653e74604a`
+- `assets/images/science-approved/water-drop-lens/page-05.png`：`d08d521c6125c1558576434da86d3090638dc61d3dd95a34260667df33a31447`
+- `assets/images/science-approved/water-drop-lens/page-06.png`：`e395e80e14dce7239caba3dc840f33d52869b31efb96e53ae02a2c99af42d65c`
+- `assets/images/science-approved/water-drop-lens/page-07.png`：`f37be7b9d9ed4aef5de97cfcffb4c56d071a54d983fb53e3c3ddd11f33d53bdc`
+- `assets/images/science-approved/water-drop-lens/page-08.png`：`b3a192f49441cd81773550fe799be52eaeff4ae9693bf4f8350780d7f066f641`
