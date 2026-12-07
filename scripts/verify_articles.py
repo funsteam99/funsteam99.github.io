@@ -44,7 +44,7 @@ for html in (home, archive, old_post, post, placement):
         if url.startswith("/home-learning-math-pilot/"):
             # This project is deployed separately as a GitHub Pages project site.
             filename = url.removeprefix("/home-learning-math-pilot/")
-            assert filename in {"index.html", "g2-learning-u01-u04-v1.html", "g3-trial.html", "zhuyin-demo-20261125.html"}, f"Unknown project URL: {url}"
+            assert filename in {"index.html", "g2-learning-u01-u04-v1.html", "g3-trial.html", "g4-u01-full-sheet-draft-20261112.html", "zhuyin-demo-20261125.html"}, f"Unknown project URL: {url}"
             with urlopen(f"https://raw.githubusercontent.com/funsteam99/home-learning-math-pilot/main/{filename}", timeout=20) as response:
                 assert response.status == 200, f"Missing project URL: {url}"
             continue
