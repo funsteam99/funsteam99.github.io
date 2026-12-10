@@ -3393,5 +3393,116 @@
         "show_number": false
       }
     ]
+  },
+  "rubber-band-pitch": {
+    "title": "橡皮筋的音樂祕密",
+    "source": "/assets/images/science-approved/rubber-band-pitch/page-01.png",
+    "source_label": "查看第1頁原圖",
+    "items": [
+      {
+        "key": "page-01",
+        "kind": "panel",
+        "alt": "橡皮筋的音樂祕密第1頁",
+        "number": 1,
+        "width": 941,
+        "height": 1672,
+        "png_sha256": "6ef6dab2d4c7eeb8760ac0a06158073b74a736c81435fac45f740f2d660f49bb",
+        "webp_sha256": "4871de2365d16b7a353a65a2e568ed9c401671f46da6dd895d5c47388e2b087d",
+        "png": "/assets/images/science-approved/rubber-band-pitch/page-01.png",
+        "webp": "/assets/images/science-approved/rubber-band-pitch/page-01.webp",
+        "show_number": false
+      },
+      {
+        "key": "page-02",
+        "kind": "panel",
+        "alt": "橡皮筋的音樂祕密第2頁",
+        "number": 2,
+        "width": 941,
+        "height": 1672,
+        "png_sha256": "0c910c2794c5c6a2a94de2c81e8c08f4b772627ccc6b0bdd55799d2352ad7b78",
+        "webp_sha256": "cc8570ed7e36a3de9485a8c84cb1555ee4589e8fdcba98d864b01b1e848b15f8",
+        "png": "/assets/images/science-approved/rubber-band-pitch/page-02.png",
+        "webp": "/assets/images/science-approved/rubber-band-pitch/page-02.webp",
+        "show_number": false
+      },
+      {
+        "key": "page-03",
+        "kind": "panel",
+        "alt": "橡皮筋的音樂祕密第3頁",
+        "number": 3,
+        "width": 941,
+        "height": 1672,
+        "png_sha256": "9ddfdd9abc08726c828dd89c2a1a7b86e94e5141463b54c255d89469b3f07056",
+        "webp_sha256": "ae4326c5c37f5ea41d1c1911525ea1ade009b44b700af83c7753fb5c5e8018e3",
+        "png": "/assets/images/science-approved/rubber-band-pitch/page-03.png",
+        "webp": "/assets/images/science-approved/rubber-band-pitch/page-03.webp",
+        "show_number": false
+      },
+      {
+        "key": "page-04",
+        "kind": "panel",
+        "alt": "橡皮筋的音樂祕密第4頁",
+        "number": 4,
+        "width": 941,
+        "height": 1671,
+        "png_sha256": "bcc3443e831e673cdbfbd0a44d1d4bad15331bfeb5808439d4f9c56d7000ca7d",
+        "webp_sha256": "cb4111770a768c33336f12b4922550c97a9b5da380e1c18e720dd39548fdc1e8",
+        "png": "/assets/images/science-approved/rubber-band-pitch/page-04.png",
+        "webp": "/assets/images/science-approved/rubber-band-pitch/page-04.webp",
+        "show_number": false
+      },
+      {
+        "key": "page-05",
+        "kind": "panel",
+        "alt": "橡皮筋的音樂祕密第5頁",
+        "number": 5,
+        "width": 941,
+        "height": 1671,
+        "png_sha256": "6bfdaea788a4d4fbb7f581b8449b3c80d26e161920736e24c38b4d9cd98d162f",
+        "webp_sha256": "ad9c9017664aafd336a83b1e90575cc80c8c1c6ac314ef7115295d364e8f2f2a",
+        "png": "/assets/images/science-approved/rubber-band-pitch/page-05.png",
+        "webp": "/assets/images/science-approved/rubber-band-pitch/page-05.webp",
+        "show_number": false
+      },
+      {
+        "key": "page-06",
+        "kind": "panel",
+        "alt": "橡皮筋的音樂祕密第6頁",
+        "number": 6,
+        "width": 941,
+        "height": 1672,
+        "png_sha256": "73c5e179bcc92a294cac90e22735307ca815e38e8c8925088d3edc2b8481306c",
+        "webp_sha256": "35827d39dbf9bdd0b364b35d1ba573003b05e5a931b2c232af090b87374eeb91",
+        "png": "/assets/images/science-approved/rubber-band-pitch/page-06.png",
+        "webp": "/assets/images/science-approved/rubber-band-pitch/page-06.webp",
+        "show_number": false
+      },
+      {
+        "key": "page-07",
+        "kind": "panel",
+        "alt": "橡皮筋的音樂祕密第7頁",
+        "number": 7,
+        "width": 941,
+        "height": 1672,
+        "png_sha256": "ef003e2e54116fd7d51d59fbf0435d9152511b98a2832e878c59a4d19ebfddd1",
+        "webp_sha256": "d451c9317f4a5608625b613ad48cea046c1c93c752a5cb3997a5a0e4d43615d9",
+        "png": "/assets/images/science-approved/rubber-band-pitch/page-07.png",
+        "webp": "/assets/images/science-approved/rubber-band-pitch/page-07.webp",
+        "show_number": false
+      },
+      {
+        "key": "page-08",
+        "kind": "panel",
+        "alt": "橡皮筋的音樂祕密第8頁",
+        "number": 8,
+        "width": 941,
+        "height": 1672,
+        "png_sha256": "242a0b7bf2f8d93c931ed9aa595db355d0b11d087ed8f4ec88090f331b94da40",
+        "webp_sha256": "6386f599e0249b1d2f9eba58f14be012a95a87bdb0c5786a61aadeb551c9000f",
+        "png": "/assets/images/science-approved/rubber-band-pitch/page-08.png",
+        "webp": "/assets/images/science-approved/rubber-band-pitch/page-08.webp",
+        "show_number": false
+      }
+    ]
   }
 }

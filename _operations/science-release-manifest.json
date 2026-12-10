@@ -168,5 +168,17 @@
     "template_sha256": "444155c99b022d67a83151ff49b7990efbbc333ecfa8da08763e245495147880",
     "card": "    <article class=\"science-card\" data-science-id=\"water-drop-lens\">\n      <a href=\"{{ '/science/water-drop-lens/' | relative_url }}\"><img src=\"{{ '/assets/images/science-approved/water-drop-lens/page-01.png' | relative_url }}\" alt=\"神奇的水滴放大鏡\" loading=\"lazy\"></a>\n      <div class=\"science-card__body\"><p>自然小探險隊</p><h2>神奇的水滴放大鏡</h2><p>跟著自然小探險隊，觀察水滴與影像的變化。</p><a class=\"science-card__link\" href=\"{{ '/science/water-drop-lens/' | relative_url }}\">閱讀分格漫畫 →</a></div>\n    </article>\n",
     "validate_panels": true
+  },
+  {
+    "id": "rubber-band-pitch",
+    "title": "橡皮筋的音樂祕密",
+    "scheduled_date": "2027-01-18",
+    "slug": "rubber-band-pitch",
+    "source": "/assets/images/science-approved/rubber-band-pitch/page-01.png",
+    "source_sha256": "6ef6dab2d4c7eeb8760ac0a06158073b74a736c81435fac45f740f2d660f49bb",
+    "template": "_operations/science-pages/rubber-band-pitch.html",
+    "template_sha256": "82b5de39cc215236079668850a3a6209f3a5e08dd0a99d1f20ac06bdb92580f5",
+    "card": "    <article class=\"science-card\" data-science-id=\"rubber-band-pitch\">\n      <a href=\"{{ '/science/rubber-band-pitch/' | relative_url }}\"><img src=\"{{ '/assets/images/science-approved/rubber-band-pitch/page-01.png' | relative_url }}\" alt=\"橡皮筋的音樂祕密\" loading=\"lazy\"></a>\n      <div class=\"science-card__body\"><p>自然小探險隊</p><h2>橡皮筋的音樂祕密</h2><p>跟著自然小探險隊，探索橡皮筋振動與音高。</p><a class=\"science-card__link\" href=\"{{ '/science/rubber-band-pitch/' | relative_url }}\">閱讀分格漫畫 →</a></div>\n    </article>\n",
+    "validate_panels": true
   }
 ]

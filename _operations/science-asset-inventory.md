@@ -168,3 +168,8 @@
 ## 五篇發布資料備妥（2026-12-07）
 
 砂糖、玩具車、冰塊、小鼓及水滴篇各有繁中8頁PNG與無損WebP，逐張解碼像素一致；圖片資訊和SHA-256見 `_data/comic_panels.json`。發布範本和manifest已建立，前文缺件描述為歷史狀態。五篇尚未到期發布，維持原定週次，由既有主排程依流程發布並驗證。
+
+
+## 橡皮筋音高篇素材交接（2026-12-10）
+
+使用者允收繁中8頁；PNG與無損WebP：`assets/images/science-approved/rubber-band-pitch/page-01` 至 `page-08`。每頁尺寸與SHA-256見 `_data/comic_panels.json`，範本 `_operations/science-pages/rubber-band-pitch.html`，預排2027-01-18 09:00 Asia/Taipei。實物預試未進行，支座與軟墊效果及音高差未實測；波形為原理示意。已發表的聲音傳播篇涉及橡皮筋吉他與頻率音高，本集聚焦有效振動長度比較，保留重疊記錄。未發布。
