@@ -79,5 +79,11 @@
     "verified_at": "2026-12-07T09:11:14+08:00",
     "deployment_commit": "4db94b48e3cb1a3cb73a26b9c6e698469df420d3",
     "pr": 79
+  },
+  "sugar-2026": {
+    "scheduled_at": "2026-12-14T09:00:00+08:00",
+    "status": "prepared",
+    "url": "https://shezi.org.tw/science/where-does-sugar-go/",
+    "source_sha256": "3ff5cb2c1901c69b289b1aa231fefaeb260fd6e9f15acf8eb09da383d01f4e25"
   }
 }
