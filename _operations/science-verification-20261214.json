@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "sugar-2026",
+  "title": "砂糖去哪裡了？",
+  "scheduled_at": "2026-12-14T09:00:00+08:00",
+  "verified_at": "2026-12-14T09:09:18+08:00",
+  "status": "verified",
+  "url": "https://shezi.org.tw/science/where-does-sugar-go/",
+  "index_url": "https://shezi.org.tw/science/",
+  "publication_pr": 86,
+  "deployment_commit": "bc44ab40aac3ad0832acbb446f6657bfa3f38957",
+  "checks": {
+    "article_http_status": 200,
+    "index_http_status": 200,
+    "index_card_link": true,
+    "reader_css": true,
+    "source": {
+      "path": "/assets/images/science-approved/sugar-2026/page-01.png",
+      "http_status": 200,
+      "sha256": "3ff5cb2c1901c69b289b1aa231fefaeb260fd6e9f15acf8eb09da383d01f4e25"
+    },
+    "panels": [
+      {
+        "number": 1,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/sugar-2026/page-01.png",
+          "http_status": 200,
+          "sha256": "3ff5cb2c1901c69b289b1aa231fefaeb260fd6e9f15acf8eb09da383d01f4e25"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/sugar-2026/page-01.webp",
+          "http_status": 200,
+          "sha256": "1bb50a7efcb1e9ba89c3e4b70bd64f58276ffd0a1190e6947c28bb4876dd1629"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 2,
+        "width": 941,
+        "height": 1671,
+        "png": {
+          "path": "/assets/images/science-approved/sugar-2026/page-02.png",
+          "http_status": 200,
+          "sha256": "515ad9d39fc24dae7b656c2dc6dbaae20db1b49b79433abea6c8c25b7ed7abc9"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/sugar-2026/page-02.webp",
+          "http_status": 200,
+          "sha256": "7256d0a80cfcead10681a79da05e8d08a2d0fd5f6d5fb136579375c6a5c83e7f"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 3,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/sugar-2026/page-03.png",
+          "http_status": 200,
+          "sha256": "fcebd5fe6247becb634b4f54c61fd48d6610d7f83b62b2172c05b8c11f7fd858"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/sugar-2026/page-03.webp",
+          "http_status": 200,
+          "sha256": "07bba9e6244a46c3a265bfdca420c02b1c63625bf7e42523bf2121245093e239"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 4,
+        "width": 941,
+        "height": 1671,
+        "png": {
+          "path": "/assets/images/science-approved/sugar-2026/page-04.png",
+          "http_status": 200,
+          "sha256": "987db78308cd69d14681c39a1f511dbb44ec3ba9d1a3181f6cc80bc03aeadafe"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/sugar-2026/page-04.webp",
+          "http_status": 200,
+          "sha256": "ab684be5be459a6108c52e3aba047eaa066ec3088cea2eb3c7b5e71f3ed5cbf6"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 5,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/sugar-2026/page-05.png",
+          "http_status": 200,
+          "sha256": "319d6f363850fbc0ddb7d7a1373f237e5cb0848009f7f35ef67fb05004a71b86"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/sugar-2026/page-05.webp",
+          "http_status": 200,
+          "sha256": "e8835eaf718b89a5261d8321001ea07418307a742fa4e63c08c93c1fbdf07c13"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 6,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/sugar-2026/page-06.png",
+          "http_status": 200,
+          "sha256": "5262477c6af8f42e10a80bf4a96954c07196c404efaa905ed9fa943ef7ca1669"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/sugar-2026/page-06.webp",
+          "http_status": 200,
+          "sha256": "e4715d0646ce5cdbc75614f7a1e8afd663cdf85f4cd8ff9625f4062d3e3be19a"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 7,
+        "width": 941,
+        "height": 1671,
+        "png": {
+          "path": "/assets/images/science-approved/sugar-2026/page-07.png",
+          "http_status": 200,
+          "sha256": "660ee961c9bfb3309690f59ccb18be5d76ea0c64a9c92cb3482df28f6309d7a5"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/sugar-2026/page-07.webp",
+          "http_status": 200,
+          "sha256": "701ae741ca1a82236c9950d6f19efba9565aa6a41e3221bab70fb3915ebb0033"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 8,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/sugar-2026/page-08.png",
+          "http_status": 200,
+          "sha256": "9dce8f4feb1aa284b7809713a63db10355b6a8a00c6d28e8c29013b563b374a2"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/sugar-2026/page-08.webp",
+          "http_status": 200,
+          "sha256": "79ecd384cc869d52ec44ba28d6d993fd9023386d6e872bec435c2e158f529f2c"
+        },
+        "pixels_equal": true
+      }
+    ]
+  }
+}
