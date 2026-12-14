@@ -82,8 +82,11 @@
   },
   "sugar-2026": {
     "scheduled_at": "2026-12-14T09:00:00+08:00",
-    "status": "prepared",
+    "status": "verified",
     "url": "https://shezi.org.tw/science/where-does-sugar-go/",
-    "source_sha256": "3ff5cb2c1901c69b289b1aa231fefaeb260fd6e9f15acf8eb09da383d01f4e25"
+    "source_sha256": "3ff5cb2c1901c69b289b1aa231fefaeb260fd6e9f15acf8eb09da383d01f4e25",
+    "verified_at": "2026-12-14T09:09:18+08:00",
+    "deployment_commit": "bc44ab40aac3ad0832acbb446f6657bfa3f38957",
+    "pr": 86
   }
 }
