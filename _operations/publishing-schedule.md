@@ -1,6 +1,6 @@
 # 社子基金會共同發佈日期表
 
-更新日期：2026-12-07。時區：Asia/Taipei（台灣時間）。
+更新日期：2026-12-14。時區：Asia/Taipei（台灣時間）。
 
 ## 自然小探險隊排程（2026-10-26 核對）
 
@@ -18,7 +18,7 @@
 | 2026-11-23 09:00 | 影子為什麼會變大？ | 已發布；2026-11-23 09:10（台灣）正式驗證通過；https://shezi.org.tw/science/shadow-size/；PR #66；部署 `cbf3e4cfa4de7188d7a67d25491b73188a93ddf2` | ChatGPT |
 | 2026-11-30 09:00 | 浮起來，還是沉下去？（董事長提供原稿；繁中8頁＋日文8頁，頁碼1～8） | 已發布；2026-11-30 09:07（台灣）正式驗證通過；https://shezi.org.tw/science/float-or-sink/；PR #73；部署 `4e2f4d4646c9910462045112ad4c3e4c13603eec`；AI清晰重製閱讀版，不冒充原始高解析稿 | ChatGPT |
 | 2026-12-07 09:00 | 紙橋大挑戰：怎樣讓紙更堅固？ | 已發布；2026-12-07 09:11（台灣）正式驗證通過；https://shezi.org.tw/science/paper-bridge/；PR #79；部署 `4db94b48e3cb1a3cb73a26b9c6e698469df420d3` | ChatGPT |
-| 2026-12-14 09:00 | 砂糖去哪裡了？ | 使用者確認已驗收；繁中8頁PNG／無損WebP、發布範本與manifest已備妥；到期依既有流程發布及驗證 | ChatGPT |
+| 2026-12-14 09:00 | 砂糖去哪裡了？ | 已發布；2026-12-14 09:09（台灣）正式驗證通過；https://shezi.org.tw/science/where-does-sugar-go/；PR #86；部署 `bc44ab40aac3ad0832acbb446f6657bfa3f38957` | ChatGPT |
 | 2026-12-21 09:00 | 玩具車的滑行大挑戰 | 使用者確認已驗收；繁中8頁PNG／無損WebP、發布範本與manifest已備妥；到期依既有流程發布及驗證 | ChatGPT |
 | 2026-12-28 09:00 | 冰塊的保暖大作戰 | 使用者確認已驗收；繁中8頁PNG／無損WebP、發布範本與manifest已備妥；到期依既有流程發布及驗證 | ChatGPT |
 | 2027-01-04 09:00 | 小鼓上的跳舞紙片 | 使用者確認已驗收；繁中8頁PNG／無損WebP、發布範本與manifest已備妥；到期依既有流程發布及驗證 | ChatGPT |
@@ -120,3 +120,11 @@
 - 依原定週次新增 `science/paper-bridge.html` 與科學目錄卡片；採已核准七格繁中版本，第5、6格為摺紙方向修正版，第5格文字已修正。砂糖、玩具車與冰塊篇維持各自原週次及缺件狀態，未提前發布。
 - 發布PR：https://github.com/funsteam99/funsteam99.github.io/pull/79；部署commit：`4db94b48e3cb1a3cb73a26b9c6e698469df420d3`。
 - 2026-12-07 09:11台灣時間，正式文章、science/目錄與七格PNG／WebP全部HTTP 200且可解碼；尺寸與PNG SHA256符合資料檔，WebP與PNG像素一致，漫畫閱讀器樣式及第一格原圖入口可用。證據：`_operations/science-verification-20261207.json`。
+
+
+## 2026-12-14 砂糖篇發布驗收
+
+- 依原定週次發布《砂糖去哪裡了？》，新增 `science/where-does-sugar-go.html` 與科學目錄卡片；發布 PR #86 已通過建置並合併。
+- 2026-12-14 09:09（台灣）驗證正式文章與 `science/` 目錄皆為 HTTP 200，文章網址：https://shezi.org.tw/science/where-does-sugar-go/ 。
+- 8頁PNG與8頁無損WebP共16個正式資產全數可用；逐檔SHA-256、尺寸與PNG/WebP像素一致性均通過，原圖SHA-256為 `3ff5cb2c1901c69b289b1aa231fefaeb260fd6e9f15acf8eb09da383d01f4e25`。
+- Pages部署commit：`bc44ab40aac3ad0832acbb446f6657bfa3f38957`；詳細結果：`_operations/science-verification-20261214.json`。後續篇目保留原週次，未提前。
