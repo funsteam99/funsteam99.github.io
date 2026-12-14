@@ -18,7 +18,7 @@
 | 2026-11-23 09:00 | 影子為什麼會變大？ | 已發布；2026-11-23 09:10（台灣）正式驗證通過；https://shezi.org.tw/science/shadow-size/；PR #66；部署 `cbf3e4cfa4de7188d7a67d25491b73188a93ddf2` | ChatGPT |
 | 2026-11-30 09:00 | 浮起來，還是沉下去？（董事長提供原稿；繁中8頁＋日文8頁，頁碼1～8） | 已發布；2026-11-30 09:07（台灣）正式驗證通過；https://shezi.org.tw/science/float-or-sink/；PR #73；部署 `4e2f4d4646c9910462045112ad4c3e4c13603eec`；AI清晰重製閱讀版，不冒充原始高解析稿 | ChatGPT |
 | 2026-12-07 09:00 | 紙橋大挑戰：怎樣讓紙更堅固？ | 已發布；2026-12-07 09:11（台灣）正式驗證通過；https://shezi.org.tw/science/paper-bridge/；PR #79；部署 `4db94b48e3cb1a3cb73a26b9c6e698469df420d3` | ChatGPT |
-| 2026-12-14 09:00 | 砂糖去哪裡了？ | 已發布；2026-12-14 09:09（台灣）正式驗證通過；https://shezi.org.tw/science/where-does-sugar-go/；PR #86；部署 `bc44ab40aac3ad0832acbb446f6657bfa3f38957` | ChatGPT |
+| 2026-12-14 09:00 | 砂糖去哪裡了？ | 2026-12-14 09:09（台灣）正式驗證通過；https://shezi.org.tw/science/where-does-sugar-go/；PR #86；部署 `bc44ab40aac3ad0832acbb446f6657bfa3f38957` | ChatGPT |
 | 2026-12-21 09:00 | 玩具車的滑行大挑戰 | 使用者確認已驗收；繁中8頁PNG／無損WebP、發布範本與manifest已備妥；到期依既有流程發布及驗證 | ChatGPT |
 | 2026-12-28 09:00 | 冰塊的保暖大作戰 | 使用者確認已驗收；繁中8頁PNG／無損WebP、發布範本與manifest已備妥；到期依既有流程發布及驗證 | ChatGPT |
 | 2027-01-04 09:00 | 小鼓上的跳舞紙片 | 使用者確認已驗收；繁中8頁PNG／無損WebP、發布範本與manifest已備妥；到期依既有流程發布及驗證 | ChatGPT |
