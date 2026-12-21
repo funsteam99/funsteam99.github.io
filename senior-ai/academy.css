@@ -50,3 +50,9 @@
 .sza #practice .sa-motion{order:2}
 .sza .sa-motion{border-radius:16px}
 }
+.sza figure .sa-motion{border-radius:48% 48% 18px 18px}
+@media(max-width:820px){
+.sza .sa-family .sa-motion{order:2}
+.sza figure .sa-motion{border-radius:16px}
+.sza .sa-motion:not(.sa-wide) video{object-position:center 40%}
+}
