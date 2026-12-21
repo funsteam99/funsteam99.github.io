@@ -32,6 +32,12 @@ services:
     badge: "年度發放 50+ 份"
 
 resources:
+  - icon: "📱"
+    tag: "樂齡數位教育"
+    title: "社子樂齡 AI 學堂"
+    desc: "用手機練習提問、安排出遊與辨認詐騙。2027 年試辦計畫尚未開放報名，歡迎先試做第一堂。"
+    provider: "社子文教基金會"
+    link: "/senior-ai/"
   - icon: "✏️"
     tag: "國小數學練習"
     title: "國小數學練習入口"
