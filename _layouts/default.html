@@ -79,6 +79,8 @@
       padding: 0.8rem 1rem;
       color: #1f2937;
     }
+    #mobileMenu { max-height: 70vh; max-height: 70dvh; }
+    body > header { max-height: 100vh; max-height: 100dvh; overflow-y: auto; }
   </style>
 </head>
 
@@ -102,18 +104,18 @@
           </div>
         </a>
 
-        <nav class="hidden lg:flex lg:space-x-4 xl:space-x-8" aria-label="主要導覽">
+        <nav class="hidden xl:flex gap-4 whitespace-nowrap" aria-label="主要導覽">
           {% for link in site.data.site_settings.navbar.links %}
           <a href="{{ link.url }}" class="text-gray-700 hover:text-blue-600 transition-colors">{{ link.label }}</a>
           {% endfor %}
         </nav>
 
-        <button id="menuToggle" class="lg:hidden p-2" aria-label="開啟導覽選單" aria-controls="mobileMenu" aria-expanded="false">
+        <button id="menuToggle" class="xl:hidden p-2" aria-label="開啟導覽選單" aria-controls="mobileMenu" aria-expanded="false">
           <i class="fas fa-bars text-gray-700"></i>
         </button>
       </div>
 
-      <div id="mobileMenu" class="lg:hidden bg-white border-t py-4 hidden">
+      <div id="mobileMenu" class="xl:hidden bg-white border-t py-4 hidden overflow-y-auto overscroll-contain">
         {% for link in site.data.site_settings.navbar.links %}
         <a href="{{ link.url }}" class="block py-2 text-gray-700 pl-4">{{ link.label }}</a>
         {% endfor %}
@@ -186,6 +188,9 @@
     const menuToggle = document.getElementById('menuToggle');
     const mobileMenu = document.getElementById('mobileMenu');
     if (menuToggle && mobileMenu) {
+      mobileMenu.addEventListener('click', event => {
+        if (event.target.closest('a')) menuToggle.click();
+      });
       menuToggle.addEventListener('click', () => {
         mobileMenu.classList.toggle('hidden');
         const expanded = !mobileMenu.classList.contains('hidden');
