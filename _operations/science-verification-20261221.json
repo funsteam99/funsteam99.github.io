@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "toycar-2026",
+  "title": "玩具車的滑行大挑戰",
+  "scheduled_at": "2026-12-21T09:00:00+08:00",
+  "verified_at": "2026-12-21T09:06:18+08:00",
+  "status": "verified",
+  "url": "https://shezi.org.tw/science/toy-car-sliding-challenge/",
+  "index_url": "https://shezi.org.tw/science/",
+  "publication_pr": 89,
+  "deployment_commit": "ce03bb9723511de3d824abb73215a0529fb6a199",
+  "checks": {
+    "article_http_status": 200,
+    "index_http_status": 200,
+    "index_card_link": true,
+    "reader_css": true,
+    "source": {
+      "path": "/assets/images/science-approved/toycar-2026/page-01.png",
+      "http_status": 200,
+      "sha256": "3a3fc139c84cedb44ed41237e35c9bb31c4cc28e5ca942ccc115c7d0fe3ed8e0"
+    },
+    "panels": [
+      {
+        "number": 1,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/toycar-2026/page-01.png",
+          "http_status": 200,
+          "sha256": "3a3fc139c84cedb44ed41237e35c9bb31c4cc28e5ca942ccc115c7d0fe3ed8e0"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/toycar-2026/page-01.webp",
+          "http_status": 200,
+          "sha256": "f75395ef343498b695043ca0e20e5cfa1f304978191962257e349cd35bca58bf"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 2,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/toycar-2026/page-02.png",
+          "http_status": 200,
+          "sha256": "ac8840d9b0b08568a3c2c3a14fa903b1f1fdb4b90cc03eb5c4a2c8e9becf3f61"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/toycar-2026/page-02.webp",
+          "http_status": 200,
+          "sha256": "f7c7f8293b3f6eb1e5f02f7c1293b68f94d859c283e9150c34721a9398e00541"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 3,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/toycar-2026/page-03.png",
+          "http_status": 200,
+          "sha256": "74c9bcd1464c8b4279f6e95b8e9117a990ace9a49b65d85bf412c95cbd12b063"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/toycar-2026/page-03.webp",
+          "http_status": 200,
+          "sha256": "fb3e3375eed3eff7ba8f68b754464ba593049f366f4a4b14a5e5d2cb160b8bfb"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 4,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/toycar-2026/page-04.png",
+          "http_status": 200,
+          "sha256": "d13de6c71e84ca0a045220df5bd14a17ce08d6b72c60a479ae9af782ecce6b14"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/toycar-2026/page-04.webp",
+          "http_status": 200,
+          "sha256": "4e25c96f8a2022ed6c5f1beaff9c34420f24e8ed8bf5f739303d17d1fabfdbe9"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 5,
+        "width": 941,
+        "height": 1671,
+        "png": {
+          "path": "/assets/images/science-approved/toycar-2026/page-05.png",
+          "http_status": 200,
+          "sha256": "1378e1830368025fbf29968bff2c9ebd5831fce77254007a940afc6cdc2413ce"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/toycar-2026/page-05.webp",
+          "http_status": 200,
+          "sha256": "7bc4b5be5ce5ea758fefa543af54ef51d9a582ecfd69d6ccbb5daef1589afde0"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 6,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/toycar-2026/page-06.png",
+          "http_status": 200,
+          "sha256": "b4b8429b352af0687a0993e1b9a03a695f0896b8fde3fbb0a3ed4b39228a4d56"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/toycar-2026/page-06.webp",
+          "http_status": 200,
+          "sha256": "580c6db9ac54aa2d0b8f4c459a245ca8a2c6da05325395d95bdf979a17e04786"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 7,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/science-approved/toycar-2026/page-07.png",
+          "http_status": 200,
+          "sha256": "1ded3d54d438f0d3eba6adf9707fe5b21acd49ff6615d18189309af7024b1a2d"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/toycar-2026/page-07.webp",
+          "http_status": 200,
+          "sha256": "db15c66b4dc2bf919ace34a1cc83b281faf05407f66b0b707c91b9e96623e130"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 8,
+        "width": 941,
+        "height": 1671,
+        "png": {
+          "path": "/assets/images/science-approved/toycar-2026/page-08.png",
+          "http_status": 200,
+          "sha256": "07c99680505ed67e5577b2e924fe153a4ccc83521df6bc6575996c7780cfc2ad"
+        },
+        "webp": {
+          "path": "/assets/images/science-approved/toycar-2026/page-08.webp",
+          "http_status": 200,
+          "sha256": "defd074350eef030ed48e8d356c7ac1823165992de65ee63216ee67366ba5ddb"
+        },
+        "pixels_equal": true
+      }
+    ]
+  }
+}
