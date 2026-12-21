@@ -88,5 +88,11 @@
     "verified_at": "2026-12-14T09:09:18+08:00",
     "deployment_commit": "bc44ab40aac3ad0832acbb446f6657bfa3f38957",
     "pr": 86
+  },
+  "toycar-2026": {
+    "scheduled_at": "2026-12-21T09:00:00+08:00",
+    "status": "prepared",
+    "url": "https://shezi.org.tw/science/toy-car-sliding-challenge/",
+    "source_sha256": "3a3fc139c84cedb44ed41237e35c9bb31c4cc28e5ca942ccc115c7d0fe3ed8e0"
   }
 }
