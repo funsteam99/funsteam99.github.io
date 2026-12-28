@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "id": "ice-insulation",
+  "title": "冰塊的保暖大作戰",
+  "scheduled_at": "2026-12-28T09:00:00+08:00",
+  "verified_at": "2026-12-28T09:10:43+08:00",
+  "status": "verified",
+  "url": "https://shezi.org.tw/science/ice-insulation/",
+  "index_url": "https://shezi.org.tw/science/",
+  "publication_pr": 104,
+  "deployment_commit": "05186d19b736ba660f6e7adce95f04d0a6a70be1",
+  "pages_deployment_url": "https://github.com/funsteam99/funsteam99.github.io/actions/runs/52199971030",
+  "checks": {
+    "article_http_status": 200,
+    "index_http_status": 200,
+    "index_card_link": true,
+    "reader_css": true,
+    "ordered_panels": true,
+    "source": {
+      "path": "/assets/images/panels/ice-insulation/zh-TW-page-01.png",
+      "http_status": 200,
+      "sha256": "5f1b9188a4b48b237e69a221aa6f419f353de70c2f69298628b28852e15546ff",
+      "link_verified": true
+    },
+    "panels": [
+      {
+        "number": 1,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-01.png",
+          "http_status": 200,
+          "sha256": "5f1b9188a4b48b237e69a221aa6f419f353de70c2f69298628b28852e15546ff"
+        },
+        "webp": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-01.webp",
+          "http_status": 200,
+          "sha256": "eab68a6d92a1be39da78b75cd0d2f8840df2ad5ae22c68b376eac1773f0c06d4"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 2,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-02.png",
+          "http_status": 200,
+          "sha256": "083c94399279455e495174446c26e058a7abd65a97a0dbcc8b1a15b4099bd43e"
+        },
+        "webp": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-02.webp",
+          "http_status": 200,
+          "sha256": "fb5c24f38a0e68d95cbbfb5dae3c8c8dca19e6919306936d5e23320d2d02547d"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 3,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-03.png",
+          "http_status": 200,
+          "sha256": "078cb6f85e0db496446ec13d812db233a9be445823b2df7b2552270432585d58"
+        },
+        "webp": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-03.webp",
+          "http_status": 200,
+          "sha256": "18c4657546ca3575999c10f7de18f9e09819a56bc693f394eb1560170a7b8a40"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 4,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-04.png",
+          "http_status": 200,
+          "sha256": "a825f7c9a9292e76614d1024cadbfcf095751809e60505f7c8f4fd30ba7dfc1f"
+        },
+        "webp": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-04.webp",
+          "http_status": 200,
+          "sha256": "60fa88cd01f7e54ef2070087341b0dae78ddb3d3cb18a1305d75c8f3307cd85a"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 5,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-05.png",
+          "http_status": 200,
+          "sha256": "5832e7d7e91860bda7e4333038f5a3988dc298fa8f2d0141320f78e630c2a8e2"
+        },
+        "webp": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-05.webp",
+          "http_status": 200,
+          "sha256": "dc07965c66ae86bf3ba4484c026f3d2a95673812c84fffab4b1d9528e9ce7aa3"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 6,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-06.png",
+          "http_status": 200,
+          "sha256": "95501a60693a03f3ed836ac29173add91ffaaec98441c29cfbe944dc1402312f"
+        },
+        "webp": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-06.webp",
+          "http_status": 200,
+          "sha256": "3474374f68340509f6055e764c7fdb5bbbe4ef94bb192c820f60add6b64c9e1b"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 7,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-07.png",
+          "http_status": 200,
+          "sha256": "affa058db41aa91dbea414af4aaa0f195256ea95e4e080a6fb67e76cca61e595"
+        },
+        "webp": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-07.webp",
+          "http_status": 200,
+          "sha256": "b086108c676b89222d0e6c7e2d1f72ab8b4a8903ea4011d083590653fb3819cb"
+        },
+        "pixels_equal": true
+      },
+      {
+        "number": 8,
+        "width": 941,
+        "height": 1672,
+        "png": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-08.png",
+          "http_status": 200,
+          "sha256": "bb2aa489a0604fab0a55f4b094d9e1ad4bcb12a7894d75a024403065418a21ad"
+        },
+        "webp": {
+          "path": "/assets/images/panels/ice-insulation/zh-TW-page-08.webp",
+          "http_status": 200,
+          "sha256": "40d88ea1bbd1a0972fa3e606c00c56b1a9bdb6d56f4d71d2b08c784f31d7fafe"
+        },
+        "pixels_equal": true
+      }
+    ]
+  }
+}
