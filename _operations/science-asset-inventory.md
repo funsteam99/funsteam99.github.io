@@ -1,6 +1,6 @@
-# 自然小探險隊 — 素材集中索引（2026-12-21）
+# 自然小探險隊 — 素材集中索引（2026-12-28）
 
-最新狀態：彩虹、密度、蝴蝶、日食、月食、冰水杯、影子、浮沉、紙橋、砂糖與玩具車篇均已正式發布驗收；玩具車篇已於2026-12-21 09:06台灣時間通過正式部署驗收。冰塊篇維持主表原定週次，素材與範本已備妥。
+最新狀態：彩虹、密度、蝴蝶、日食、月食、冰水杯、影子、浮沉、紙橋、砂糖、玩具車及冰塊篇均已正式發布驗收。冰塊篇於 2026-12-28 09:10:43 台灣時間通過正式部署驗收。
 
 用途：ChatGPT 與 Codex 協作時先看本表，再核對官網及素材實體。**找到 ChatGPT 檔案庫附件，不等於圖片已上傳 GitHub，也不等於官網已發布。**
 
@@ -189,3 +189,9 @@
 - 2026-12-21 09:06（台灣）驗證文章及科學目錄HTTP 200，目錄卡片連結正確。
 - 繁中8頁PNG及8頁無損WebP共16檔逐一通過HTTP、manifest SHA-256、尺寸及PNG/WebP像素一致性檢查；第1頁原圖SHA-256為 `3a3fc139c84cedb44ed41237e35c9bb31c4cc28e5ca942ccc115c7d0fe3ed8e0`。
 - 詳細驗證報告：`_operations/science-verification-20261221.json`。
+
+## 2026-12-28 冰塊篇正式發布驗收
+
+- 正式文章 https://shezi.org.tw/science/ice-insulation/，發布 PR #104，部署 commit `05186d19b736ba660f6e7adce95f04d0a6a70be1`。
+- 繁中 8 頁位於 `assets/images/panels/ice-insulation/zh-TW-page-01.png` 至 `zh-TW-page-08.png`，各頁有同名無損 WebP。16 檔逐一驗證通過。
+- 第 1 頁原圖 `/assets/images/panels/ice-insulation/zh-TW-page-01.png`，SHA-256 `5f1b9188a4b48b237e69a221aa6f419f353de70c2f69298628b28852e15546ff`。逐檔紀錄見 `_operations/science-verification-20261228.json`。
