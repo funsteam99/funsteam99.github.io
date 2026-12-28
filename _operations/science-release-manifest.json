@@ -180,5 +180,17 @@
     "template_sha256": "82b5de39cc215236079668850a3a6209f3a5e08dd0a99d1f20ac06bdb92580f5",
     "card": "    <article class=\"science-card\" data-science-id=\"rubber-band-pitch\">\n      <a href=\"{{ '/science/rubber-band-pitch/' | relative_url }}\"><img src=\"{{ '/assets/images/science-approved/rubber-band-pitch/page-01.png' | relative_url }}\" alt=\"橡皮筋的音樂祕密\" loading=\"lazy\"></a>\n      <div class=\"science-card__body\"><p>自然小探險隊</p><h2>橡皮筋的音樂祕密</h2><p>跟著自然小探險隊，探索橡皮筋振動與音高。</p><a class=\"science-card__link\" href=\"{{ '/science/rubber-band-pitch/' | relative_url }}\">閱讀分格漫畫 →</a></div>\n    </article>\n",
     "validate_panels": true
+  },
+  {
+    "id": "water-capillary",
+    "title": "水會往上跑嗎？",
+    "scheduled_date": "2027-01-25",
+    "slug": "water-capillary",
+    "source": "/assets/images/science-approved/water-capillary/page-01.png",
+    "source_sha256": "6d3b6708ba3593d2ee2de339f7bc29710d7d85d1ec283a26c9c2d087bda5af8d",
+    "template": "_operations/science-pages/water-capillary.html",
+    "template_sha256": "b2e4c44ebc659c383a1ece8fa717c422a1e969e3844f339e92e4faf3c31b8897",
+    "card": "    <article class=\"science-card\" data-science-id=\"water-capillary\">\n      <a href=\"{{ '/science/water-capillary/' | relative_url }}\"><img src=\"{{ '/assets/images/science-approved/water-capillary/page-01.png' | relative_url }}\" alt=\"水會往上跑嗎？\" loading=\"lazy\"></a>\n      <div class=\"science-card__body\"><p>自然小探險隊</p><h2>水會往上跑嗎？</h2><p>紙巾只沾到一點水，濕痕為什麼會往上爬？</p><a class=\"science-card__link\" href=\"{{ '/science/water-capillary/' | relative_url }}\">閱讀分格漫畫 →</a></div>\n    </article>\n",
+    "validate_panels": true
   }
 ]
