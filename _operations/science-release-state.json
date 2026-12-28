@@ -100,8 +100,11 @@
   },
   "ice-insulation": {
     "scheduled_at": "2026-12-28T09:00:00+08:00",
-    "status": "prepared",
+    "status": "verified",
     "url": "https://shezi.org.tw/science/ice-insulation/",
-    "source_sha256": "5f1b9188a4b48b237e69a221aa6f419f353de70c2f69298628b28852e15546ff"
+    "source_sha256": "5f1b9188a4b48b237e69a221aa6f419f353de70c2f69298628b28852e15546ff",
+    "verified_at": "2026-12-28T09:10:43+08:00",
+    "deployment_commit": "05186d19b736ba660f6e7adce95f04d0a6a70be1",
+    "pr": 104
   }
 }
