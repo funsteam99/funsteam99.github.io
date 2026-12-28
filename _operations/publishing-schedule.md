@@ -1,6 +1,6 @@
 # 社子基金會共同發佈日期表
 
-更新日期：2026-12-21。時區：Asia/Taipei（台灣時間）。
+更新日期：2026-12-28。時區：Asia/Taipei（台灣時間）。
 
 ## 自然小探險隊排程（2026-10-26 核對）
 
@@ -20,7 +20,7 @@
 | 2026-12-07 09:00 | 紙橋大挑戰：怎樣讓紙更堅固？ | 已發布；2026-12-07 09:11（台灣）正式驗證通過；https://shezi.org.tw/science/paper-bridge/；PR #79；部署 `4db94b48e3cb1a3cb73a26b9c6e698469df420d3` | ChatGPT |
 | 2026-12-14 09:00 | 砂糖去哪裡了？ | 2026-12-14 09:09（台灣）正式驗證通過；https://shezi.org.tw/science/where-does-sugar-go/；PR #86；部署 `bc44ab40aac3ad0832acbb446f6657bfa3f38957` | ChatGPT |
 | 2026-12-21 09:00 | 玩具車的滑行大挑戰 | 2026-12-21 09:06（台灣）正式驗證通過；https://shezi.org.tw/science/toy-car-sliding-challenge/；PR #89；部署 `ce03bb9723511de3d824abb73215a0529fb6a199` | ChatGPT |
-| 2026-12-28 09:00 | 冰塊的保暖大作戰 | 使用者確認已驗收；繁中8頁PNG／無損WebP、發布範本與manifest已備妥；到期依既有流程發布及驗證 | ChatGPT |
+| 2026-12-28 09:00 | 冰塊的保暖大作戰 | 2026-12-28 09:10:43（台灣）正式驗證通過；https://shezi.org.tw/science/ice-insulation/；PR #104；部署 `05186d19b736ba660f6e7adce95f04d0a6a70be1` | ChatGPT |
 | 2027-01-04 09:00 | 小鼓上的跳舞紙片 | 使用者確認已驗收；繁中8頁PNG／無損WebP、發布範本與manifest已備妥；到期依既有流程發布及驗證 | ChatGPT |
 | 2027-01-11 09:00 | 神奇的水滴放大鏡 | 使用者確認已驗收；繁中8頁PNG／無損WebP、發布範本與manifest已備妥；到期依既有流程發布及驗證 | ChatGPT |
 | 2027-01-18 09:00 | 橡皮筋的音樂祕密 | 使用者允收繁中8頁；PNG／無損WebP、發布範本與manifest已同步；實物預試未進行，音高結果不預填；到期依既有流程檢查、發布及驗證 | ChatGPT |
@@ -136,3 +136,10 @@
 - 2026-12-21 09:06（台灣）驗證正式文章與 `science/` 目錄皆為 HTTP 200，文章網址：https://shezi.org.tw/science/toy-car-sliding-challenge/ 。
 - 8頁PNG與8頁無損WebP共16個正式資產全數可用；逐檔SHA-256、尺寸與PNG/WebP像素一致性均通過，原圖SHA-256為 `3a3fc139c84cedb44ed41237e35c9bb31c4cc28e5ca942ccc115c7d0fe3ed8e0`。
 - Pages部署commit：`ce03bb9723511de3d824abb73215a0529fb6a199`；詳細結果：`_operations/science-verification-20261221.json`。後續篇目保留原週次，未提前。
+
+## 2026-12-28 冰塊篇發布驗收
+
+- 依 2026-12-28 09:00 原定週次發布《冰塊的保暖大作戰》。
+- 2026-12-28 09:10:43（台灣）驗證正式文章 https://shezi.org.tw/science/ice-insulation/ 與科學目錄均為 HTTP 200，八頁依序顯示，首張原圖入口可用。
+- 八張 PNG 與八張無損 WebP 均通過 HTTP、SHA-256、尺寸與逐頁像素一致性檢查。
+- 發布 PR #104，部署 commit `05186d19b736ba660f6e7adce95f04d0a6a70be1`，Pages 部署 https://github.com/funsteam99/funsteam99.github.io/actions/runs/52199971030。驗收報告見 `_operations/science-verification-20261228.json`。
