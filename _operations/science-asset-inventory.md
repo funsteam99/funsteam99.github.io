@@ -195,3 +195,7 @@
 - 正式文章 https://shezi.org.tw/science/ice-insulation/，發布 PR #104，部署 commit `05186d19b736ba660f6e7adce95f04d0a6a70be1`。
 - 繁中 8 頁位於 `assets/images/panels/ice-insulation/zh-TW-page-01.png` 至 `zh-TW-page-08.png`，各頁有同名無損 WebP。16 檔逐一驗證通過。
 - 第 1 頁原圖 `/assets/images/panels/ice-insulation/zh-TW-page-01.png`，SHA-256 `5f1b9188a4b48b237e69a221aa6f419f353de70c2f69298628b28852e15546ff`。逐檔紀錄見 `_operations/science-verification-20261228.json`。
+
+## 水會往上跑嗎？（2026-12-28 核定）
+
+核定繁中 v3 八頁，沿用原稿，排除隔離測試版。圖檔 assets/images/science-approved/water-capillary/，每頁雜湊見 _data/comic_panels.json。2027-01-25 09:00 台灣時間待發布，實物未預試。
