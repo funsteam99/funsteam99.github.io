@@ -97,5 +97,11 @@
     "verified_at": "2026-12-21T09:06:18+08:00",
     "deployment_commit": "ce03bb9723511de3d824abb73215a0529fb6a199",
     "pr": 89
+  },
+  "ice-insulation": {
+    "scheduled_at": "2026-12-28T09:00:00+08:00",
+    "status": "prepared",
+    "url": "https://shezi.org.tw/science/ice-insulation/",
+    "source_sha256": "5f1b9188a4b48b237e69a221aa6f419f353de70c2f69298628b28852e15546ff"
   }
 }
